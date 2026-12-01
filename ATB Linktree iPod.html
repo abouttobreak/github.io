@@ -1,0 +1,1502 @@
+<!doctype html>
+<html>
+
+<head>
+  <meta charset=utf8>
+  <meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <style>
+    :root {
+      color-scheme: light;
+      box-sizing: border-box;
+      padding-top: env(safe-area-inset-top, 0px);
+      padding-bottom: env(safe-area-inset-bottom, 0px)
+    }
+
+    html {
+      scroll-padding-top: env(safe-area-inset-top, 0px)
+    }
+
+    body {
+      margin: 0;
+      padding: 0;
+      font: 14px -apple-system, BlinkMacSystemFont, sans-serif;
+      background: #fff;
+      color: #000
+    }
+
+    img {
+      max-width: 100%
+    }
+
+    [hidden]:not([hidden=until-found i]) {
+      display: none !important
+    }
+  </style>
+</head>
+
+<body>
+  <title>;)</title>
+  <meta name="claude:viewport-fit-sides" content="cover">
+  <meta name="description"
+    content="Turn the click wheel to open music, videos, tour dates, merch, bio, socials and contact.">
+  <meta name="theme-color" content="#050505">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="About To Break - Retro iPod Linktree by CAG">
+  <meta property="og:description" content="About To Break - Retro iPod Linktree by CAG">
+  <link rel="stylesheet"
+    href="https://fonts.googleapis.com/css2?family=Barlow+Semi+Condensed:wght@500;600&family=Permanent+Marker&family=Pixelify+Sans:wght@500;600;700&display=swap">
+  <style>
+    /* Layout: one iPod centred on pure black, scaled as a single unit to fit any viewport. All content lives on its LCD. */
+    :root {
+      --black: #050505;
+      --ivory: #F1EEDD;
+      --lcd: #B8B8B0;
+      --ink: #252525;
+      --bezel: #171717;
+      --wheel: #E8E6DA;
+      --wheel-ink: #5B594F;
+      --orange: #E65D3C;
+      --accent: var(--orange);
+      --font-lcd: "Pixelify Sans", "Courier New", ui-monospace, monospace;
+      --font-label: "Barlow Semi Condensed", "Arial Narrow", Arial, sans-serif;
+      --font-sticker: "Permanent Marker", "Marker Felt", "Comic Sans MS", cursive;
+      --s: 1;
+      color-scheme: dark;
+    }
+
+    *,
+    *::before,
+    *::after {
+      box-sizing: border-box;
+    }
+
+    [hidden] {
+      display: none !important;
+    }
+
+    html,
+    body {
+      height: 100%;
+    }
+
+    body {
+      margin: 0;
+      background: var(--black);
+      color: var(--lcd);
+      font-family: var(--font-label);
+      padding-block: 12px;
+      padding-left: max(16px, env(safe-area-inset-left, 0px));
+      padding-right: max(16px, env(safe-area-inset-right, 0px));
+      overflow: hidden;
+      -webkit-tap-highlight-color: transparent;
+    }
+
+    .sr {
+      position: absolute;
+      width: 1px;
+      height: 1px;
+      margin: -1px;
+      padding: 0;
+      overflow: hidden;
+      clip: rect(0 0 0 0);
+      white-space: nowrap;
+      border: 0;
+    }
+
+    .stage {
+      height: 100%;
+      display: grid;
+      place-items: center;
+      min-width: 0;
+      min-height: 0;
+    }
+
+    .fit {
+      position: relative;
+      width: calc(340px * var(--s));
+      height: calc(590px * var(--s));
+      animation: enter .55s cubic-bezier(.2, .7, .2, 1);
+    }
+
+    @keyframes enter {
+      from {
+        opacity: 0;
+        transform: scale(.96);
+      }
+
+      to {
+        opacity: 1;
+        transform: none;
+      }
+    }
+
+    /* ---------- Device body ---------- */
+    .device {
+      position: absolute;
+      left: 0;
+      top: 0;
+      width: 340px;
+      height: 590px;
+      transform: scale(var(--s));
+      transform-origin: 0 0;
+      border-radius: 30px;
+      background: linear-gradient(180deg, #F6F3E4 0%, #F1EEDD 42%, #E8E4CE 100%);
+      box-shadow:
+        inset 0 1px 0 rgba(255, 255, 255, .85),
+        inset 0 -3px 7px rgba(120, 110, 80, .2),
+        inset 2px 0 3px rgba(255, 255, 255, .35),
+        inset -2px 0 3px rgba(120, 110, 80, .14),
+        0 0 0 1px rgba(0, 0, 0, .35),
+        0 28px 60px rgba(0, 0, 0, .9);
+      user-select: none;
+      -webkit-user-select: none;
+    }
+
+    .device::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      border-radius: inherit;
+      pointer-events: none;
+      background-image: url("data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 .55 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+      opacity: .09;
+      mix-blend-mode: multiply;
+    }
+
+    /* ---------- Screen ---------- */
+    .screen {
+      position: absolute;
+      left: 19px;
+      top: 32px;
+      width: 302px;
+      height: 249px;
+      padding: 7px;
+      border-radius: 16px;
+      background: var(--bezel);
+      box-shadow: inset 0 0 0 1px #000, 0 1px 0 rgba(255, 255, 255, .75), 0 -1px 0 rgba(0, 0, 0, .08);
+      z-index: 1;
+    }
+
+    .lcd {
+      position: relative;
+      width: 100%;
+      height: 100%;
+      overflow: hidden;
+      border-radius: 9px;
+      background: linear-gradient(180deg, #BEBEB6 0%, #B4B4AC 100%);
+      color: var(--ink);
+      font-family: var(--font-lcd);
+      font-weight: 400;
+    }
+
+    .lcd::after {
+      content: "";
+      position: absolute;
+      inset: 0;
+      pointer-events: none;
+      z-index: 5;
+      border-radius: inherit;
+      background:
+        repeating-linear-gradient(0deg, rgba(0, 0, 0, .04) 0 1px, transparent 1px 3px),
+        radial-gradient(ellipse at 50% 0%, rgba(255, 255, 255, .18), transparent 62%);
+      box-shadow: inset 0 2px 7px rgba(0, 0, 0, .4), inset 0 0 0 1px rgba(0, 0, 0, .28);
+    }
+
+    .hdr {
+      position: absolute;
+      top: 0;
+      left: 0;
+      right: 0;
+      height: 31px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      padding: 0 9px;
+      border-bottom: 2px solid var(--ink);
+      background: linear-gradient(#C4C4BC, #B9B9B1);
+      font-size: 15px;
+      font-weight: 700;
+      letter-spacing: .07em;
+      text-transform: uppercase;
+    }
+
+    .hi {
+      flex: none;
+      width: 16px;
+      height: 16px;
+      display: grid;
+      place-items: center;
+    }
+
+    .hi svg {
+      width: 13px;
+      height: 13px;
+      display: block;
+    }
+
+    .hi.dim {
+      opacity: .55;
+    }
+
+    .ht {
+      flex: 1;
+      min-width: 0;
+      text-align: center;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+
+    .hb {
+      flex: none;
+      width: 24px;
+      height: 12px;
+    }
+
+    .hb svg {
+      width: 24px;
+      height: 12px;
+      display: block;
+    }
+
+    .list,
+    .player {
+      position: absolute;
+      left: 0;
+      right: 0;
+      top: 33px;
+      bottom: 0;
+    }
+
+    .list {
+      overflow: hidden;
+    }
+
+    .refresh {
+      animation: lcd .22s steps(4, end);
+    }
+
+    @keyframes lcd {
+      0% {
+        opacity: .1;
+      }
+
+      40% {
+        opacity: .85;
+        transform: translateY(-1px);
+      }
+
+      100% {
+        opacity: 1;
+        transform: none;
+      }
+    }
+
+    .row {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      min-height: 34px;
+      padding: 0 16px 0 10px;
+      font-size: 15px;
+      font-weight: 600;
+      letter-spacing: .05em;
+      line-height: 1.15;
+      text-transform: uppercase;
+      color: inherit;
+      text-decoration: none;
+      cursor: pointer;
+      user-select: none;
+      -webkit-user-select: none;
+    }
+
+    @media (hover: hover) {
+      .row[data-k="item"]:hover:not([aria-selected="true"]) {
+        background: rgba(0, 0, 0, .09);
+      }
+    }
+
+    .row[aria-selected="true"] {
+      background: var(--ink);
+      color: var(--lcd);
+    }
+
+    .row.two {
+      padding-block: 5px;
+      min-height: 42px;
+    }
+
+    .lbl {
+      flex: 1;
+      min-width: 0;
+      display: flex;
+      flex-direction: column;
+    }
+
+    .l1,
+    .sub {
+      overflow: hidden;
+      text-overflow: ellipsis;
+      white-space: nowrap;
+    }
+
+    .sub {
+      font-size: 11px;
+      font-weight: 500;
+      letter-spacing: .04em;
+      opacity: .85;
+    }
+
+    .rt {
+      flex: none;
+      display: grid;
+      place-items: center;
+    }
+
+    .rt.chev svg {
+      width: 8px;
+      height: 12px;
+      display: block;
+    }
+
+    .rt.note svg {
+      width: 14px;
+      height: 14px;
+      display: block;
+    }
+
+    .ico {
+      flex: none;
+      display: grid;
+      place-items: center;
+    }
+
+    .ico svg {
+      width: 16px;
+      height: 16px;
+      display: block;
+    }
+
+    .tag {
+      flex: none;
+      font-size: 10px;
+      line-height: 13px;
+      letter-spacing: .08em;
+      padding: 0 4px;
+      border: 1.5px solid currentColor;
+    }
+
+    .thumb {
+      flex: none;
+      width: 30px;
+      height: 22px;
+      border: 2px solid currentColor;
+      display: grid;
+      place-items: center;
+      overflow: hidden;
+    }
+
+    .thumb svg {
+      width: 10px;
+      height: 10px;
+      display: block;
+    }
+
+    .thumb img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      filter: grayscale(1) contrast(1.2);
+    }
+
+    .row.text {
+      display: block;
+      cursor: default;
+      padding: 6px 12px 2px;
+      min-height: 0;
+      font-size: 13px;
+      font-weight: 500;
+      letter-spacing: .02em;
+      line-height: 1.3;
+      text-transform: none;
+      white-space: normal;
+      overflow-wrap: anywhere;
+    }
+
+    .row.text.h {
+      padding-top: 9px;
+      font-size: 15px;
+      font-weight: 700;
+      letter-spacing: .05em;
+      text-transform: uppercase;
+    }
+
+    .row.meta {
+      cursor: default;
+      gap: 10px;
+      padding: 9px 12px 7px 10px;
+    }
+
+    .meta .art {
+      flex: none;
+      width: 54px;
+      height: 54px;
+      border: 2px solid var(--ink);
+      overflow: hidden;
+    }
+
+    .mtxt {
+      min-width: 0;
+      display: grid;
+      gap: 3px;
+    }
+
+    .mtxt b {
+      font-size: 14px;
+      line-height: 1.15;
+      letter-spacing: .04em;
+      overflow-wrap: anywhere;
+    }
+
+    .mtxt span {
+      font-size: 11px;
+      font-weight: 500;
+      opacity: .85;
+    }
+
+    .row.imgrow {
+      cursor: default;
+      display: block;
+      padding: 8px 12px 4px 10px;
+    }
+
+    .imgbox {
+      height: 92px;
+      border: 2px solid var(--ink);
+      overflow: hidden;
+    }
+
+    .imgbox.tall {
+      height: 150px;
+    }
+
+    .imgbox img,
+    .art img,
+    .pl-art img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+      filter: grayscale(1) contrast(1.15);
+      mix-blend-mode: multiply;
+    }
+
+    .ph {
+      width: 100%;
+      height: 100%;
+      display: grid;
+      place-content: center;
+      justify-items: center;
+      gap: 3px;
+      color: var(--ink);
+      background: repeating-linear-gradient(45deg, rgba(37, 37, 37, .15) 0 2px, transparent 2px 6px);
+    }
+
+    .ph i svg {
+      width: 18px;
+      height: 18px;
+      display: block;
+    }
+
+    .ph b {
+      font-size: 9px;
+      font-weight: 600;
+      letter-spacing: .1em;
+      text-transform: uppercase;
+    }
+
+    .sb {
+      position: absolute;
+      right: 3px;
+      top: 38px;
+      bottom: 5px;
+      width: 5px;
+      border: 1.5px solid var(--ink);
+      z-index: 4;
+    }
+
+    .sb i {
+      position: absolute;
+      left: 0;
+      right: 0;
+      background: var(--ink);
+    }
+
+    /* Now playing */
+    .player {
+      padding: 10px 12px;
+      display: flex;
+      flex-direction: column;
+      gap: 7px;
+    }
+
+    .pl-top {
+      display: flex;
+      gap: 10px;
+      align-items: center;
+    }
+
+    .pl-art {
+      flex: none;
+      width: 68px;
+      height: 68px;
+      border: 2px solid var(--ink);
+      overflow: hidden;
+    }
+
+    .pl-meta {
+      min-width: 0;
+      display: grid;
+      gap: 2px;
+    }
+
+    .pl-t {
+      font-size: 15px;
+      font-weight: 700;
+      letter-spacing: .04em;
+      text-transform: uppercase;
+      line-height: 1.15;
+      overflow: hidden;
+      display: -webkit-box;
+      -webkit-line-clamp: 2;
+      -webkit-box-orient: vertical;
+      overflow-wrap: anywhere;
+    }
+
+    .pl-r {
+      font-size: 12px;
+      text-transform: uppercase;
+      letter-spacing: .04em;
+      opacity: .85;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+
+    .pl-n {
+      font-size: 11px;
+      letter-spacing: .06em;
+      opacity: .75;
+    }
+
+    .pl-bar {
+      height: 10px;
+      border: 2px solid var(--ink);
+      padding: 1px;
+    }
+
+    .pl-bar i {
+      display: block;
+      height: 100%;
+      width: 0;
+      background: var(--ink);
+    }
+
+    .pl-time {
+      display: flex;
+      justify-content: space-between;
+      font-size: 11px;
+      letter-spacing: .06em;
+      margin-top: -2px;
+    }
+
+    .pl-viz {
+      flex: 1;
+      min-height: 0;
+      display: flex;
+      align-items: flex-end;
+      gap: 3px;
+    }
+
+    .pl-viz i {
+      flex: 1;
+      height: 14%;
+      background: var(--ink);
+      animation: eq var(--t, .8s) steps(5, end) var(--d, 0s) infinite alternate paused;
+    }
+
+    .pl-on .pl-viz i {
+      animation-play-state: running;
+    }
+
+    @keyframes eq {
+      from {
+        height: 12%;
+      }
+
+      to {
+        height: 100%;
+      }
+    }
+
+    .pl-note {
+      min-height: 13px;
+      font-size: 10px;
+      letter-spacing: .1em;
+      text-align: center;
+      text-transform: uppercase;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .vol {
+      display: inline-flex;
+      gap: 2px;
+    }
+
+    .vol i {
+      width: 6px;
+      height: 8px;
+      border: 1.5px solid var(--ink);
+    }
+
+    .vol i.on {
+      background: var(--ink);
+    }
+
+    .toast {
+      position: absolute;
+      left: 10px;
+      right: 10px;
+      bottom: 8px;
+      z-index: 6;
+      padding: 5px 6px;
+      text-align: center;
+      text-transform: uppercase;
+      font-size: 12px;
+      letter-spacing: .08em;
+      background: var(--ink);
+      color: var(--lcd);
+    }
+
+    /* ---------- Click wheel ---------- */
+    .wheel {
+      position: absolute;
+      left: 60px;
+      top: 325px;
+      width: 220px;
+      height: 220px;
+      z-index: 2;
+      border-radius: 50%;
+      background: radial-gradient(circle at 50% 28%, #EFEDE2 0%, #E8E6DA 55%, #DFDCCD 100%);
+      box-shadow:
+        inset 0 2px 1px rgba(255, 255, 255, .85),
+        inset 0 -2px 4px rgba(90, 85, 60, .2),
+        0 1px 0 rgba(255, 255, 255, .75),
+        0 3px 7px rgba(80, 75, 50, .28),
+        0 0 0 1px rgba(0, 0, 0, .09);
+      touch-action: none;
+      cursor: grab;
+      transition: transform .12s;
+    }
+
+    .wheel.drag {
+      cursor: grabbing;
+      transform: scale(.992);
+    }
+
+    .wbtn {
+      position: absolute;
+      display: grid;
+      place-items: center;
+      padding: 0;
+      border: 0;
+      background: none;
+      color: var(--wheel-ink);
+      cursor: pointer;
+      border-radius: 14px;
+      font: 600 15px/1 var(--font-label);
+      letter-spacing: .04em;
+      touch-action: manipulation;
+      transition: transform .08s, color .12s;
+    }
+
+    .wbtn svg {
+      width: 20px;
+      height: 14px;
+      fill: currentColor;
+      display: block;
+    }
+
+    .wbtn:hover {
+      color: #26251F;
+    }
+
+    .wbtn:active {
+      transform: scale(.9);
+    }
+
+    .w-menu {
+      left: 75px;
+      top: 8px;
+      width: 70px;
+      height: 46px;
+    }
+
+    .w-prev {
+      left: 8px;
+      top: 75px;
+      width: 46px;
+      height: 70px;
+    }
+
+    .w-next {
+      left: 166px;
+      top: 75px;
+      width: 46px;
+      height: 70px;
+    }
+
+    .w-play {
+      left: 75px;
+      top: 166px;
+      width: 70px;
+      height: 46px;
+    }
+
+    .center {
+      position: absolute;
+      left: 72px;
+      top: 72px;
+      width: 76px;
+      height: 76px;
+      padding: 0;
+      border: 0;
+      border-radius: 50%;
+      cursor: pointer;
+      background: radial-gradient(circle at 50% 30%, #F4F2E8, #E3E0D3);
+      box-shadow: inset 0 1px 1px rgba(255, 255, 255, .95), inset 0 -2px 3px rgba(90, 85, 60, .14), 0 1px 3px rgba(70, 65, 40, .35), 0 0 0 1px rgba(0, 0, 0, .08);
+      touch-action: manipulation;
+      transition: transform .08s, box-shadow .08s;
+    }
+
+    .center:active {
+      transform: scale(.97);
+      box-shadow: inset 0 2px 5px rgba(70, 65, 40, .3), 0 0 0 1px rgba(0, 0, 0, .1);
+    }
+
+    .wbtn:focus-visible,
+    .center:focus-visible {
+      outline: 2px solid var(--accent);
+      outline-offset: -2px;
+    }
+
+    /* ---------- Stickers ---------- */
+    .sticker {
+      position: absolute;
+      z-index: 3;
+      pointer-events: none;
+      filter: drop-shadow(0 1px 1.5px rgba(0, 0, 0, .4));
+    }
+
+    .s-logo {
+      left: 255px;
+      top: 510px;
+      width: 70px;
+      height: 70px;
+      transform: rotate(-7deg);
+    }
+
+    .s-face {
+      position: relative;
+      width: 100%;
+      height: 100%;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 1px;
+      background: var(--accent);
+      border: 3px solid #F6F2E4;
+      border-radius: 7px;
+      clip-path: polygon(0 0, 100% 0, 100% 78%, 78% 100%, 0 100%);
+      color: #141414;
+      font-family: var(--font-sticker);
+      text-align: center;
+      line-height: 1;
+    }
+
+    .s-face::after {
+      content: "";
+      position: absolute;
+      right: -3px;
+      bottom: -3px;
+      width: 25%;
+      height: 25%;
+      background: linear-gradient(135deg, #D9D3B9 50%, transparent 50%);
+    }
+
+    .st-top {
+      font-size: 9px;
+      letter-spacing: .08em;
+      text-transform: uppercase;
+      max-width: 90%;
+      overflow: hidden;
+      text-overflow: ellipsis;
+      white-space: nowrap;
+    }
+
+    .st-main {
+      font-size: 27px;
+      text-transform: uppercase;
+      transform: rotate(-3deg);
+      max-width: 96%;
+      overflow: hidden;
+      text-overflow: clip;
+      white-space: nowrap;
+    }
+
+    .s-face img {
+      width: 86%;
+      height: 86%;
+      object-fit: contain;
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+
+      .fit,
+      .refresh {
+        animation: none;
+      }
+
+      .wbtn,
+      .center,
+      .wheel {
+        transition: none;
+      }
+
+      .pl-viz i {
+        animation: none;
+        height: 18%;
+      }
+
+      .pl-on .pl-viz i {
+        height: 45%;
+      }
+    }
+  </style>
+
+  <main class="stage" id="stage">
+    <h1 class="sr" id="srName">Band site</h1>
+    <div class="sr" id="live" aria-live="polite"></div>
+    <noscript>
+      <p class="sr">This site is an interactive iPod and needs JavaScript to run.</p>
+    </noscript>
+    <div class="fit">
+      <div class="device" id="device">
+
+        <div class="screen">
+          <div class="lcd" id="lcd">
+            <div class="hdr">
+              <span class="hi dim" id="hIcon"></span>
+              <span class="ht" id="hTitle"></span>
+              <span class="hb" id="hBatt" aria-hidden="true"></span>
+            </div>
+            <div class="list" id="list" role="listbox" aria-label="Menu"></div>
+            <div class="player" id="player" hidden></div>
+            <div class="sb" id="sb" hidden><i></i></div>
+            <div class="toast" id="toast" role="status" hidden></div>
+          </div>
+        </div>
+
+        <div class="wheel" id="wheel">
+          <button type="button" class="wbtn w-menu" id="bMenu"
+            aria-label="Menu. Tap to go back, hold to return to the main menu."><span>menu</span></button>
+          <button type="button" class="wbtn w-prev" id="bPrev" aria-label="Previous"><svg viewBox="0 0 20 14"
+              aria-hidden="true">
+              <path d="M10 1v12L2 7zM19 1v12l-8-6z" />
+            </svg></button>
+          <button type="button" class="wbtn w-next" id="bNext" aria-label="Next"><svg viewBox="0 0 20 14"
+              aria-hidden="true">
+              <path d="M10 1v12l8-6zM1 1v12l8-6z" />
+            </svg></button>
+          <button type="button" class="wbtn w-play" id="bPlay" aria-label="Play or pause"><svg viewBox="0 0 22 14"
+              aria-hidden="true">
+              <path d="M1 1v12l8-6zM13 1h3v12h-3zM18.5 1h3v12h-3z" />
+            </svg></button>
+          <button type="button" class="center" id="bSel" aria-label="Select"></button>
+        </div>
+
+        <div class="sticker s-logo" aria-hidden="true">
+          <div class="s-face" id="stFace"><span class="st-top" id="stTop"></span><span class="st-main"
+              id="stMain"></span></div>
+        </div>
+
+      </div>
+    </div>
+  </main>
+
+  <script>
+    (function () {
+      'use strict';
+
+      /* =====================================================================
+         BAND CONFIG
+         Everything the site shows comes from this one object. Replace the
+         placeholders ("YOUR ...") with real details. Any value that still
+         starts with "YOUR" is treated as "not set": links show a LINK NOT SET
+         notice instead of opening, and images show a hatched placeholder.
+         Images and audio need to be data: URIs or files hosted with the page.
+         ===================================================================== */
+      const BAND = {
+        name: 'ABOUT TO BREAK',
+        accent: '#000000',                       // BAND_ACCENT_COLOR (sticker colour)
+        sticker: { image: 'Assets/ATB Circle Logo.png' },  // BAND_LOGO: text, or an image URL in "image"
+        photo: 'Assets/Bandfoto 102026.jpeg',                               // BAND_PHOTO
+
+        links: {
+          spotify: 'https://open.spotify.com/intl-es/artist/223uFw3LCkhJxOdMyyGwJk?si=k0Z5IfO3RnC0rYOmdfntIQ',
+          appleMusic: 'https://music.apple.com/es/artist/about-to-break/1845727957',
+          amazonMusic: 'https://music.amazon.de/artists/B0FVWKG6TM?ref=dm_sh_AS46wz9k9w7ZeS6Ssvx7Yqywv',
+          bandcamp: 'https://abouttobreak.bandcamp.com/album/a-secret-to-keep',
+          instagram: 'https://www.instagram.com/abouttobreakband/',
+          tiktok: 'https://www.tiktok.com/@abouttobreakband',
+          youtube: 'https://www.youtube.com/@abouttobreak'
+        },
+
+        email: {
+          general: 'abouttobreak.band@gmail.com'
+        },
+
+        // type: SINGLE, ALBUM, EP ... The first SINGLE and first ALBUM become "Latest single" / "Latest album".
+        // preview: an audio file (mp3/ogg/wav) for the Player; leave empty for none.
+        releases: [
+          {
+            type: 'SINGLE', title: 'OVERDRIVE', year: '2026', artwork: 'Assets/OVERDRIVE Cover.jpg',
+            tracks: [{ title: 'OVERDRIVE', preview: 'Assets/ATBOverdrive0.6-converted.mp3' }]
+          },
+          {
+            type: 'SINGLE', title: 'PATTERNS', year: '2026', artwork: 'Assets/PATTERNS Cover.jpg',
+            tracks: [{ title: 'PATTERNS', preview: 'Assets/AboutToBreakPatternsMixMstrV3-converted.mp3' }]
+          },
+                    {
+            type: 'EP', title: 'A Secret To Keep', year: '2025', artwork: 'Assets/A Secret To Keep Cover.jpg',
+            tracks: [
+              { title: 'Intro', preview: 'Assets/AboutToBreakIntro-converted.mp3' },
+              { title: 'Again', preview: 'Assets/AboutToBreakAgain-converted.mp3' },
+              { title: 'I`m Not Like You', preview: 'Assets/AboutToBreakNotLikeU-converted.mp3' },
+              { title: 'Rising', preview: 'Assets/AboutToBreakRising-converted.mp3' },
+              { title: 'Feel Alive', preview: 'Assets/AboutToBreakFeelAlive-converted.mp3' }
+            ]
+          }
+        ],
+
+        videos: [
+          {
+            title: 'OFFICIAL VIDEOS', items: [
+              { title: 'PATTERNS', url: 'https://www.youtube.com/watch?v=-env2M_U8gI', thumb: '' },
+              { title: 'OVERDRIVE', url: 'https://www.youtube.com/watch?v=h6jnz1IzCwg&list=RDh6jnz1IzCwg&start_radio=1', thumb: '' }]
+          },
+          {
+            title: 'PLAYTHROUGHS', items: [
+              { title: 'OVERDRIVE Drum Playthrough', url: 'https://youtu.be/hbk56DulOKU?si=Zg-MHTgDi1nb46kt', thumb: '' },
+              { title: 'PATTERNS Drum Playthrough', url: 'https://youtu.be/9I9bNWEfLr0?si=4n6W3OOUuOwbpZKY', thumb: '' },
+              { title: 'PATTERNS Acoustic', url: 'https://youtu.be/6LLmJLfD8s0?si=_ezBUc90qHM8YJox', thumb: '' },
+              { title: 'Im Not Like You Vocal Cover', url: 'https://youtu.be/wH9FdbfWl9M?si=AsxL32gSDQPsCkyn', thumb: '' },]
+          },
+          {
+            title: 'VISUALIZERS', items: [
+              { title: 'A Secret To Keep Full EP', url: 'https://www.youtube.com/watch?v=0zS0yB4qhig', thumb: '' }]
+          }
+        ],
+
+        // Keep shows in date order. The first one is marked NEXT.
+        shows: [
+          { date: '23.01.2027', venue: 'kARLSRUHE UNDERGROUND FEST', city: 'KARLSRUHE', country: 'DE', ticketUrl: 'https://tickets.p-acht.org/fest/?utm_source=ig&utm_medium=social&utm_content=link_in_bio' }
+        ],
+
+        merch: [
+          { name: 'T-SHIRTS', description: 'Official T-Shirts', url: 'https://www.amazon.de/dp/B0CWN2ZVBG?ref=cm_sw_r_cso_wa_apin_dp_E19MK27FGF8WDAPGTYKR&social_share=cm_sw_r_cso_wa_apin_dp_E19MK27FGF8WDAPGTYKR&starsLeft=1&newPreview=1&skipTwisterOG=1&customId=B07536XX75&customizationToken=MC_Assembly_1%23B07536XX75&th=1&psc=1' }
+        ],
+
+        about: {
+          bio: ['About To Break is a five-piece modern metal band from the Mannheim area, Germany, who have been working together on their own distinctive sound since 2023. Musically, the band combines modern heaviness with catchy melodies and versatile vocals. Heavy riffs meet melodic passages and a voice whose roots lie in R&B and soul. In 2025, the band released their first EP, “A Secret To Keep”, followed by the singles “PATTERNS” and “OVERDRIVE”. Since then, About To Break has continued to release new music, evolving and refining their sound with every release'],
+          members: [
+            { name: 'Eleah', role: 'VOCALS' },
+            { name: 'Tamino', role: 'LEAD GUITAR' },
+            { name: 'Carlos', role: 'RHYTHM GUITAR' },
+            { name: 'David', role: 'BASS' },
+            { name: 'Alessio', role: 'DRUMS' }
+          ],
+        }
+      };
+
+      /* ---------------------------------------------------------------- helpers */
+      const $ = (s, r) => (r || document).querySelector(s);
+      const clamp = (n, a, b) => Math.max(a, Math.min(b, n));
+      const esc = s => String(s == null ? '' : s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+      const isPlaceholder = v => !v || /^YOUR\b/i.test(String(v).trim());
+      const isHttp = u => /^https?:\/\//i.test(String(u || '').trim());
+      const isMail = u => /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(String(u || '').trim());
+      const hasImg = s => !!s && !isPlaceholder(s);
+      const fmt = s => (isFinite(s) ? Math.floor(s / 60) + ':' + String(Math.floor(s % 60)).padStart(2, '0') : '-:--');
+
+      const ICON = {
+        note: '<svg viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M6 2.8 13.5 1.2v8.6h-1.6V4.1L7.6 5v7H6z"/><circle cx="4.6" cy="12" r="2.3"/><circle cx="11.7" cy="10.4" r="2.3"/></svg>',
+        chev: '<svg viewBox="0 0 8 12" aria-hidden="true"><path d="M1.5 1.5 6 6l-4.5 4.5" fill="none" stroke="currentColor" stroke-width="2.2"/></svg>',
+        play: '<svg viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M3 2v12l10-6z"/></svg>',
+        pause: '<svg viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M3 2h3.4v12H3zM9.6 2H13v12H9.6z"/></svg>',
+        batt: '<svg viewBox="0 0 24 12" aria-hidden="true"><rect x="1" y="1" width="19" height="10" rx="1.5" fill="none" stroke="currentColor" stroke-width="1.6"/><rect x="21" y="4" width="2.5" height="4" fill="currentColor"/><path d="M3.5 3.5h2.6v5H3.5zM7.5 3.5h2.6v5H7.5z" fill="currentColor"/></svg>',
+        instagram: '<svg viewBox="0 0 16 16" aria-hidden="true"><rect x="2" y="2" width="12" height="12" rx="3.5" fill="none" stroke="currentColor" stroke-width="1.6"/><circle cx="8" cy="8" r="2.8" fill="none" stroke="currentColor" stroke-width="1.6"/><circle cx="11.7" cy="4.3" r=".9" fill="currentColor"/></svg>',
+        youtube: '<svg viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path fill-rule="evenodd" d="M4 3h8a3 3 0 0 1 3 3v4a3 3 0 0 1-3 3H4a3 3 0 0 1-3-3V6a3 3 0 0 1 3-3zM6.6 5.8v4.4L10.6 8z"/></svg>',
+        spotify: '<svg viewBox="0 0 16 16" aria-hidden="true"><circle cx="8" cy="8" r="6.6" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M4.6 6.2c2.4-.7 5-.5 7 .7M5 8.6c2-.5 4-.3 5.7.7M5.4 10.8c1.6-.4 3-.2 4.3.5" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/></svg>'
+      };
+      ICON.tiktok = ICON.note;
+
+      const media = (src, label) => hasImg(src)
+        ? '<img src="' + esc(src) + '" alt="' + esc(label) + '" decoding="async">'
+        : '<span class="ph"><i>' + ICON.note + '</i><b>' + esc(label) + '</b></span>';
+
+      /* ---------------------------------------------------------------- state */
+      const TRACKS = [];
+      BAND.releases.forEach((r, ri) => r.tracks.forEach((t, ti) => TRACKS.push({ ri, ti, title: t.title, preview: t.preview || '', release: r })));
+      const trackIndex = (ri, ti) => Math.max(0, TRACKS.findIndex(t => t.ri === ri && t.ti === ti));
+      const trackHasAudio = t => !!t && !isPlaceholder(t.preview);
+
+      const st = { stack: [{ id: 'main', p: null, sel: null, top: 0 }], playing: false, played: false, track: 0 };
+      let cur = { title: '', rows: [] };
+      let sels = [], rowEls = [];
+      const top = () => st.stack[st.stack.length - 1];
+
+      const lcd = $('#lcd'), list = $('#list'), playerEl = $('#player'), sb = $('#sb'), toastEl = $('#toast');
+      const hIcon = $('#hIcon'), hTitle = $('#hTitle'), live = $('#live');
+
+      /* ---------------------------------------------------------------- screens */
+      const item = (label, o) => Object.assign({ t: 'item', label }, o || {});
+      const L = BAND.links, M = BAND.email;
+
+      const SCREENS = {
+        main: () => ({
+          title: BAND.name, rows: [
+            item('PLAYER', { go: ['player'], right: 'note' }),
+            item('MUSIC', { go: ['music'] }),
+            item('VIDEOS', { go: ['videos'] }),
+            item('TOUR DATES', { go: ['tour'] }),
+            item('MERCH', { go: ['merch'] }),
+            item('ABOUT', { go: ['about'] }),
+            item('SOCIALS', { go: ['socials'] }),
+            item('CONTACT', { go: ['contact'] })
+          ]
+        }),
+
+        player: () => ({ title: 'NOW PLAYING', kind: 'player', rows: [] }),
+
+        music: () => {
+          const R = BAND.releases, rows = [];
+          const iS = R.findIndex(r => /single/i.test(r.type));
+          const iA = R.findIndex(r => /album/i.test(r.type));
+          if (iS > -1) rows.push(item('LATEST SINGLE', { go: ['release', iS] }));
+          if (iA > -1) rows.push(item('LATEST ALBUM', { go: ['release', iA] }));
+          rows.push(item('DISCOGRAPHY', { go: ['discography'] }));
+          rows.push(item('SPOTIFY', { url: L.spotify }), item('APPLE MUSIC', { url: L.appleMusic }),
+            item('AMAZON MUSIC', { url: L.amazonMusic }), item('BANDCAMP', { url: L.bandcamp }));
+          return { title: 'MUSIC LIBRARY', rows };
+        },
+        discography: () => ({ title: 'DISCOGRAPHY', rows: BAND.releases.map((r, i) => item(r.title, { sub: r.type + ' · ' + r.year, go: ['release', i] })) }),
+        release: i => {
+          const r = BAND.releases[i];
+          const rows = [{ t: 'meta', title: r.title, sub: r.type + ' · ' + r.year, src: r.artwork }];
+          r.tracks.forEach((t, ti) => rows.push(item(String(ti + 1).padStart(2, '0') + ' ' + t.title, { play: [i, ti], right: 'note' })));
+          return { title: r.type, rows };
+        },
+
+        videos: () => ({ title: 'VIDEO LIBRARY', rows: BAND.videos.map((c, i) => item(c.title, { go: ['vlist', i] })) }),
+        vlist: i => {
+          const c = BAND.videos[i];
+          return { title: c.title, rows: c.items.map(v => item(v.title, { url: v.url, thumb: { src: v.thumb } })) };
+        },
+
+        tour: () => ({
+          title: 'UPCOMING SHOWS', rows: BAND.shows.length
+            ? BAND.shows.map((s, i) => item(s.date + ' · ' + s.city, { sub: s.venue + ', ' + s.country, url: s.ticketUrl, tag: i === 0 ? 'NEXT' : '' }))
+            : [{ t: 'text', cls: 'h', text: 'NO SHOWS ANNOUNCED' }]
+        }),
+
+        merch: () => ({ title: 'OFFICIAL MERCH', rows: BAND.merch.map((m, i) => item(m.name, { go: ['product', i] })) }),
+        product: i => {
+          const m = BAND.merch[i];
+          return {
+            title: m.name, rows: [
+              { t: 'text', cls: 'p', text: m.description },
+              item('BUY ON STORE', { url: m.url })
+            ]
+          };
+        },
+
+        about: () => ({
+          title: 'ABOUT THE BAND', rows: [
+            item('BIOGRAPHY', { go: ['atext', 'bio'] }),
+            item('BAND PHOTO', { go: ['atext', 'photo'] }),
+            item('MEMBERS', { go: ['atext', 'members'] }),
+          ]
+        }),
+        atext: k => {
+          const A = BAND.about;
+          if (k === 'bio') return { title: 'BIOGRAPHY', rows: A.bio.map(t => ({ t: 'text', cls: 'p', text: t })) };
+          if (k === 'photo') return { title: 'BAND PHOTO', rows: [{ t: 'img', src: BAND.photo, label: 'BAND PHOTO', tall: true }] };
+          if (k === 'members') return { title: 'MEMBERS', rows: A.members.flatMap(m => [{ t: 'text', cls: 'h', text: m.name }, { t: 'text', cls: 'p', text: m.role }]) };
+        },
+
+        socials: () => ({
+          title: 'FIND US ONLINE', rows: [
+            item('INSTAGRAM', { url: L.instagram, icon: 'instagram' }),
+            item('TIKTOK', { url: L.tiktok, icon: 'tiktok' }),
+            item('YOUTUBE', { url: L.youtube, icon: 'youtube' }),
+            item('SPOTIFY', { url: L.spotify, icon: 'spotify' })
+          ]
+        }),
+
+        contact: () => ({
+          title: 'GET IN TOUCH', rows: [
+            item('GENERAL', { sub: M.general, mail: M.general })
+          ]
+        })
+      };
+
+      /* ---------------------------------------------------------------- rendering */
+      function rowHTML(r, i) {
+        if (r.t === 'text') return '<div class="row text ' + (r.cls || '') + '" role="presentation" data-k="text" data-i="' + i + '">' + esc(r.text) + '</div>';
+        if (r.t === 'meta') return '<div class="row meta" role="presentation" data-k="meta" data-i="' + i + '"><div class="art">' + media(r.src, 'ARTWORK') + '</div><div class="mtxt"><b>' + esc(r.title) + '</b><span>' + esc(r.sub) + '</span></div></div>';
+        if (r.t === 'img') return '<div class="row imgrow" role="presentation" data-k="img" data-i="' + i + '"><div class="imgbox' + (r.tall ? ' tall' : '') + '">' + media(r.src, r.label) + '</div></div>';
+
+        const right = r.right === 'note' ? '<span class="rt note">' + ICON.note + '</span>' : '<span class="rt chev">' + ICON.chev + '</span>';
+        const tag = r.tag ? '<span class="tag">' + esc(r.tag) + '</span>' : '';
+        const thumb = r.thumb ? '<span class="thumb">' + (hasImg(r.thumb.src) ? '<img src="' + esc(r.thumb.src) + '" alt="">' : ICON.play) + '</span>' : '';
+        const ico = r.icon ? '<span class="ico">' + ICON[r.icon] + '</span>' : '';
+        const inner = ico + thumb + '<span class="lbl"><span class="l1">' + esc(r.label) + '</span>' + (r.sub ? '<span class="sub">' + esc(r.sub) + '</span>' : '') + '</span>' + tag + right;
+        let tagName = 'div', attrs = '';
+        if (isHttp(r.url)) { tagName = 'a'; attrs = ' href="' + esc(String(r.url).trim()) + '" target="_blank" rel="noopener noreferrer"'; }
+        else if (r.mail && isMail(r.mail)) { tagName = 'a'; attrs = ' href="mailto:' + esc(String(r.mail).trim()) + '"'; }
+        return '<' + tagName + ' class="row' + (r.sub ? ' two' : '') + '" role="option" data-k="item" id="r' + i + '" data-i="' + i + '" aria-selected="false" tabindex="-1"' + attrs + '>' + inner + '</' + tagName + '>';
+      }
+
+      function fixImages(root) {
+        root.querySelectorAll('img').forEach(img => img.addEventListener('error', () => {
+          const t = document.createElement('template');
+          t.innerHTML = media('', img.alt || 'IMAGE').trim();
+          img.replaceWith(t.content.firstChild);
+        }, { once: true }));
+      }
+
+      function flash(el) {
+        if (!el) return;
+        el.classList.remove('refresh'); void el.offsetWidth; el.classList.add('refresh');
+      }
+
+      function setHeaderIcon() {
+        hIcon.innerHTML = st.played && !st.playing ? ICON.pause : ICON.play;
+        hIcon.classList.toggle('dim', !st.played);
+      }
+
+      function announce(msg) { live.textContent = msg; }
+
+      function render() {
+        const e = top();
+        const def = SCREENS[e.id](e.p);
+        cur = def;
+        hTitle.textContent = def.title;
+        const isPlayer = def.kind === 'player';
+        list.hidden = isPlayer;
+        playerEl.hidden = !isPlayer;
+        if (isPlayer) {
+          sb.hidden = true;
+          renderPlayer();
+          flash(playerEl);
+        } else {
+          sels = def.rows.map((r, i) => (r.t === 'item' ? i : -1)).filter(i => i >= 0);
+          if (e.sel == null || sels.indexOf(e.sel) < 0) e.sel = sels.length ? sels[0] : -1;
+          list.innerHTML = def.rows.map(rowHTML).join('');
+          rowEls = Array.prototype.slice.call(list.children);
+          fixImages(list);
+          list.scrollTop = e.top || 0;
+          markSel();
+          updateScrollbar();
+          flash(list);
+        }
+        setHeaderIcon();
+        announce(def.title);
+      }
+
+      function markSel() {
+        const e = top();
+        rowEls.forEach((el, i) => { if (el.dataset.k === 'item') el.setAttribute('aria-selected', i === e.sel ? 'true' : 'false'); });
+        const el = rowEls[e.sel];
+        if (el) { list.setAttribute('aria-activedescendant', el.id); announce((cur.rows[e.sel].label || '') + (cur.rows[e.sel].sub ? ', ' + cur.rows[e.sel].sub : '')); }
+      }
+
+      function updateScrollbar() {
+        const max = list.scrollHeight - list.clientHeight;
+        if (max <= 1) { sb.hidden = true; return; }
+        sb.hidden = false;
+        const track = sb.clientHeight - 3;
+        const th = Math.max(10, track * list.clientHeight / list.scrollHeight);
+        const thumb = sb.firstElementChild;
+        thumb.style.height = th + 'px';
+        thumb.style.top = ((track - th) * list.scrollTop / max) + 'px';
+      }
+      list.addEventListener('scroll', updateScrollbar);
+
+      function reveal(i) {
+        const el = rowEls[i]; if (!el) return;
+        const h = list.clientHeight; let t = list.scrollTop;
+        if (i === sels[0]) t = 0;
+        else if (el.offsetTop < t) t = el.offsetTop;
+        else if (el.offsetTop + el.offsetHeight > t + h) t = el.offsetTop + el.offsetHeight - h;
+        list.scrollTop = t;
+      }
+
+      let tt = null;
+      function toast(msg) {
+        clearTimeout(tt);
+        toastEl.textContent = msg; toastEl.hidden = false; announce(msg);
+        tt = setTimeout(() => { toastEl.hidden = true; }, 1700);
+      }
+
+      /* ---------------------------------------------------------------- navigation */
+      function push(id, p) { top().top = list.scrollTop; st.stack.push({ id, p, sel: null, top: 0 }); render(); }
+      function back() { if (st.stack.length > 1) { st.stack.pop(); render(); } }
+      function home() { if (st.stack.length > 1) { st.stack.length = 1; render(); } }
+
+      function scrollRows(dir) {
+        const max = list.scrollHeight - list.clientHeight;
+        if (max > 0) list.scrollTop = clamp(list.scrollTop + dir * 34, 0, max);
+      }
+
+      let volTimer = null;
+      function showVol() {
+        const note = $('.pl-note', playerEl); if (!note) return;
+        const n = Math.round(audio.volume * 10);
+        note.innerHTML = 'VOL <span class="vol">' + '<i class="on"></i>'.repeat(n) + '<i></i>'.repeat(10 - n) + '</span>';
+        clearTimeout(volTimer);
+        volTimer = setTimeout(setNote, 1400);
+      }
+
+      function step(dir) {
+        if (cur.kind === 'player') { audio.volume = clamp(Math.round((audio.volume + dir * 0.1) * 10) / 10, 0, 1); showVol(); return; }
+        const e = top(), i = sels.indexOf(e.sel), j = i + dir;
+        if (i >= 0 && j >= 0 && j < sels.length) { e.sel = sels[j]; markSel(); reveal(e.sel); }
+        else scrollRows(dir);
+      }
+
+      /* Prev / Next: one track on the player, one row everywhere else (never more). */
+      function prevNext(dir) { if (cur.kind === 'player') changeTrack(dir); else step(dir); }
+
+      function activate() {
+        if (cur.kind === 'player') { togglePlay(); return; }
+        const e = top(), r = cur.rows[e.sel];
+        if (!r || r.t !== 'item') return;
+        const el = rowEls[e.sel];
+        if (r.go) { push(r.go[0], r.go[1]); return; }
+        if (r.play) {
+          st.track = trackIndex(r.play[0], r.play[1]); loadTrack(); push('player');
+          if (!st.playing) togglePlay();
+          else if (trackHasAudio(TRACKS[st.track])) { const p = audio.play(); if (p && p.catch) p.catch(() => { setPlaying(false); toast('PREVIEW BLOCKED'); }); }
+          return;
+        }
+        if (el && el.tagName === 'A') { el.click(); return; }
+        toast(r.mail !== undefined ? 'EMAIL NOT SET' : 'LINK NOT SET');
+      }
+
+      list.addEventListener('click', ev => {
+        const el = ev.target.closest('.row'); if (!el || el.dataset.k !== 'item') return;
+        const i = +el.dataset.i, r = cur.rows[i], e = top();
+        e.sel = i; markSel();
+        if (r.mail && isMail(r.mail)) copyText(String(r.mail).trim());
+        if (el.tagName === 'A') return;
+        activate();
+      });
+
+      function copyText(txt) {
+        try {
+          navigator.clipboard.writeText(txt).then(() => toast('ADDRESS COPIED'), () => toast('SELECT ADDRESS TO COPY'));
+        } catch (err) { toast('SELECT ADDRESS TO COPY'); }
+      }
+
+      /* ---------------------------------------------------------------- player */
+      const audio = new Audio();
+      audio.preload = 'none';
+      audio.volume = 0.8;
+      audio.dataset.src = '';
+
+      function loadTrack() {
+        const t = TRACKS[st.track];
+        if (trackHasAudio(t)) {
+          if (audio.dataset.src !== t.preview) { audio.src = t.preview; audio.dataset.src = t.preview; }
+        } else {
+          audio.pause(); audio.removeAttribute('src'); audio.dataset.src = '';
+        }
+      }
+
+      function setPlaying(v) {
+        st.playing = v; if (v) st.played = true;
+        setHeaderIcon();
+        playerEl.classList.toggle('pl-on', v);
+        setNote();
+      }
+
+      function togglePlay() {
+        const t = TRACKS[st.track];
+        if (!t) { toast('NO TRACKS SET'); return; }
+        if (st.playing) { audio.pause(); setPlaying(false); return; }
+        loadTrack();
+        setPlaying(true);
+        if (trackHasAudio(t)) {
+          const p = audio.play();
+          if (p && p.catch) p.catch(() => { setPlaying(false); toast('PREVIEW BLOCKED'); });
+        }
+      }
+
+      function changeTrack(dir) {
+        if (!TRACKS.length) return;
+        st.track = (st.track + dir + TRACKS.length) % TRACKS.length;
+        loadTrack();
+        if (st.playing && trackHasAudio(TRACKS[st.track])) { const p = audio.play(); if (p && p.catch) p.catch(() => setPlaying(false)); }
+        if (cur.kind === 'player') renderPlayer();
+      }
+
+      audio.addEventListener('timeupdate', () => {
+        const bar = $('.pl-bar i', playerEl); if (!bar || !audio.duration) return;
+        bar.style.width = (audio.currentTime / audio.duration * 100) + '%';
+        const sp = playerEl.querySelectorAll('.pl-time span');
+        if (sp.length === 2) { sp[0].textContent = fmt(audio.currentTime); sp[1].textContent = '-' + fmt(audio.duration - audio.currentTime); }
+      });
+      audio.addEventListener('ended', () => { changeTrack(1); });
+      audio.addEventListener('error', () => { if (audio.dataset.src) { setPlaying(false); toast('PREVIEW FILE NOT FOUND'); } });
+
+      function setNote() {
+        const note = $('.pl-note', playerEl); if (!note) return;
+        const t = TRACKS[st.track];
+        note.textContent = !trackHasAudio(t) ? 'PREVIEW AUDIO NOT SET' : (st.playing ? 'PLAYING' : 'PAUSED');
+      }
+
+      function renderPlayer() {
+        const t = TRACKS[st.track];
+        if (!t) { playerEl.innerHTML = '<div class="pl-note">NO TRACKS SET</div>'; return; }
+        let bars = '';
+        for (let k = 0; k < 24; k++) bars += '<i style="--d:-' + ((k * 0.37) % 1).toFixed(2) + 's;--t:' + (0.55 + (k * 7 % 5) * 0.12).toFixed(2) + 's"></i>';
+        playerEl.className = 'player' + (st.playing ? ' pl-on' : '');
+        playerEl.innerHTML =
+          '<div class="pl-top"><div class="pl-art">' + media(t.release.artwork, 'ARTWORK') + '</div>' +
+          '<div class="pl-meta"><div class="pl-t">' + esc(t.title) + '</div><div class="pl-r">' + esc(t.release.title) + '</div>' +
+          '<div class="pl-n">' + (st.track + 1) + ' OF ' + TRACKS.length + '</div></div></div>' +
+          '<div class="pl-bar"><i></i></div><div class="pl-time"><span>0:00</span><span>-:--</span></div>' +
+          '<div class="pl-viz" aria-hidden="true">' + bars + '</div><div class="pl-note"></div>';
+        fixImages(playerEl);
+        setNote();
+      }
+
+      /* ---------------------------------------------------------------- click wheel */
+      const wheel = $('#wheel'), device = $('#device');
+      const STEP_DEG = 24;
+      let drag = null;
+
+      wheel.addEventListener('pointerdown', ev => {
+        if (ev.target.closest('.center') || (ev.pointerType === 'mouse' && ev.button !== 0)) return;
+        const r = wheel.getBoundingClientRect(), cx = r.left + r.width / 2, cy = r.top + r.height / 2;
+        if (Math.hypot(ev.clientX - cx, ev.clientY - cy) > r.width / 2) return;
+        drag = { id: ev.pointerId, cx, cy, last: Math.atan2(ev.clientY - cy, ev.clientX - cx), acc: 0, sx: ev.clientX, sy: ev.clientY, captured: false };
+      });
+      wheel.addEventListener('pointermove', ev => {
+        if (!drag || ev.pointerId !== drag.id) return;
+        if (!drag.captured && Math.hypot(ev.clientX - drag.sx, ev.clientY - drag.sy) > 6) {
+          drag.captured = true;
+          try { wheel.setPointerCapture(ev.pointerId); } catch (err) { /* ignore */ }
+          wheel.classList.add('drag');
+        }
+        const a = Math.atan2(ev.clientY - drag.cy, ev.clientX - drag.cx);
+        let d = a - drag.last;
+        if (d > Math.PI) d -= 2 * Math.PI;
+        if (d < -Math.PI) d += 2 * Math.PI;
+        drag.last = a;
+        if (!drag.captured) return;
+        drag.acc += d * 180 / Math.PI;
+        while (drag.acc >= STEP_DEG) { drag.acc -= STEP_DEG; step(1); }
+        while (drag.acc <= -STEP_DEG) { drag.acc += STEP_DEG; step(-1); }
+      });
+      function endDrag(ev) {
+        if (drag && ev.pointerId === drag.id) { drag = null; wheel.classList.remove('drag'); }
+      }
+      wheel.addEventListener('pointerup', endDrag);
+      wheel.addEventListener('pointercancel', endDrag);
+      wheel.addEventListener('lostpointercapture', endDrag);
+
+      /* Mouse wheel / trackpad: at most one step per event so a single notch never skips a row. */
+      let wAcc = 0, wTimer = null;
+      device.addEventListener('wheel', ev => {
+        ev.preventDefault();
+        const dy = ev.deltaY * (ev.deltaMode === 1 ? 33 : ev.deltaMode === 2 ? 200 : 1);
+        wAcc += dy;
+        clearTimeout(wTimer); wTimer = setTimeout(() => { wAcc = 0; }, 220);
+        if (Math.abs(wAcc) >= 60) { step(wAcc > 0 ? 1 : -1); wAcc = 0; }
+      }, { passive: false });
+
+      $('#bSel').addEventListener('click', activate);
+      $('#bPlay').addEventListener('click', togglePlay);
+      $('#bPrev').addEventListener('click', () => prevNext(-1));
+      $('#bNext').addEventListener('click', () => prevNext(1));
+
+      const bMenu = $('#bMenu');
+      let holdT = null, held = false;
+      bMenu.addEventListener('pointerdown', () => { held = false; clearTimeout(holdT); holdT = setTimeout(() => { held = true; home(); }, 550); });
+      ['pointerup', 'pointerleave', 'pointercancel'].forEach(n => bMenu.addEventListener(n, () => clearTimeout(holdT)));
+      bMenu.addEventListener('click', () => { if (held) { held = false; return; } back(); });
+
+      document.addEventListener('keydown', ev => {
+        if (ev.metaKey || ev.ctrlKey || ev.altKey) return;
+        const onControl = ev.target && ev.target.closest && ev.target.closest('button, a');
+        switch (ev.key) {
+          case 'ArrowDown': ev.preventDefault(); step(1); break;
+          case 'ArrowUp': ev.preventDefault(); step(-1); break;
+          case 'ArrowRight': ev.preventDefault(); prevNext(1); break;
+          case 'ArrowLeft': ev.preventDefault(); prevNext(-1); break;
+          case 'Enter': if (!onControl) { ev.preventDefault(); activate(); } break;
+          case ' ': if (!onControl) { ev.preventDefault(); togglePlay(); } break;
+          case 'Escape': case 'Backspace': ev.preventDefault(); back(); break;
+          case 'Home': ev.preventDefault(); home(); break;
+          default: break;
+        }
+      });
+
+      /* ---------------------------------------------------------------- setup */
+      function setup() {
+        $('#srName').textContent = BAND.name;
+        $('#hBatt').innerHTML = ICON.batt;
+        const root = document.documentElement;
+        if (/^#[0-9a-f]{3,8}$/i.test(BAND.accent || '')) root.style.setProperty('--accent', BAND.accent);
+        if (hasImg(BAND.sticker.image)) {
+          $('#stFace').innerHTML = '<img src="' + esc(BAND.sticker.image) + '" alt="">';
+        } else {
+          $('#stTop').textContent = BAND.sticker.top;
+          $('#stMain').textContent = BAND.sticker.main;
+        }
+        const stage = $('#stage');
+        function fit() {
+          const s = Math.max(0.4, Math.min(stage.clientWidth / 340, stage.clientHeight / 590, 1.5));
+          root.style.setProperty('--s', (s * 0.98).toFixed(4));
+          updateScrollbar();
+        }
+        if (window.ResizeObserver) new ResizeObserver(fit).observe(stage);
+        window.addEventListener('resize', fit);
+        fit();
+        render();
+      }
+      setup();
+    })();
+  </script>
+
+</body>
+
+</html>
